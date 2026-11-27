@@ -12,14 +12,14 @@ Jingbo Xu<sup>1*</sup>, Jianjie Fang<sup>1*</sup>, Zhuohang Li<sup>1</sup>, Ziha
 
 <sup>*</sup>Joint first authors &nbsp; <sup>†</sup>Corresponding authors
 
-[![Project Page](https://img.shields.io/badge/Project-Page-c96442?style=for-the-badge)](https://xumanba.github.io/UniW-A-M/)
+[![Project Page](https://img.shields.io/badge/Project-Page-c96442?style=for-the-badge)](https://tsinghua-fib-lab.github.io/UniW-A-M/)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.18697-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.18697)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Weights-ffcc4d?style=for-the-badge)](https://huggingface.co/xumanba/UniW-A-M)
 [![License](https://img.shields.io/badge/License-Apache%202.0-3d3d3a?style=for-the-badge)](LICENSE)
 
-<a href="https://xumanba.github.io/UniW-A-M/"><img src="docs/media/teaser.webp" width="92%" alt="UniW(A)M demo: real-world folding clothes, folding box, tabletop cleaning and RoboTwin 2.0"></a>
+<a href="https://tsinghua-fib-lab.github.io/UniW-A-M/"><img src="docs/media/teaser.webp" width="92%" alt="UniW(A)M demo: real-world folding clothes, folding box, tabletop cleaning and RoboTwin 2.0"></a>
 
-<sub>Real-world and simulation episodes. Full videos and interactive results are on the <a href="https://xumanba.github.io/UniW-A-M/">project page</a>.</sub>
+<sub>Real-world and simulation episodes. Full videos and interactive results are on the <a href="https://tsinghua-fib-lab.github.io/UniW-A-M/">project page</a>.</sub>
 
 </div>
 
@@ -46,7 +46,7 @@ Jingbo Xu<sup>1*</sup>, Jianjie Fang<sup>1*</sup>, Zhuohang Li<sup>1</sup>, Ziha
 
 <p align="center"><img src="docs/media/overview.png" width="95%" alt="UniW(A)M overview"></p>
 
-For results and analyses, see the [paper](https://arxiv.org/abs/2610.18697) and the [project page](https://xumanba.github.io/UniW-A-M/).
+For results and analyses, see the [paper](https://arxiv.org/abs/2610.18697) and the [project page](https://tsinghua-fib-lab.github.io/UniW-A-M/).
 
 ## Updates
 
@@ -83,7 +83,7 @@ uses PyTorch 2.8.0, torchvision 0.23.0 and CUDA 12.8 wheels.
 ### Create and activate an environment
 
 ```bash
-git clone https://github.com/xumanba/UniW-A-M.git
+git clone https://github.com/tsinghua-fib-lab/UniW-A-M.git
 cd UniW-A-M
 
 conda create -n uniwam python=3.11 -y
