@@ -14,7 +14,7 @@ separately (`tokenizer_path`).
 
 Checkpoints written by this code store `experiment_cfg/effective_config.json`,
 which is validated against the launch configuration. The released
-[`folding_clothes`](https://huggingface.co/xumanba/UniW-A-M/tree/main/folding_clothes)
+[`folding_clothes`](https://huggingface.co/tsinghua-fib-lab/UniW-A-M/tree/main/folding_clothes)
 checkpoint was saved without it; set `ALLOW_LEGACY_EFFECTIVE_CONFIG=1` when
 loading it.
 
